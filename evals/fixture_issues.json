@@ -1,0 +1,10 @@
+[
+  {"number": 3, "title": "Search is case sensitive for descriptions", "body": "Searching tickets only matches titles. Text in the description is never found.", "labels": ["bug"], "state": "open"},
+  {"number": 5, "title": "CSV export crashes with non-English titles", "body": "Exporting tickets whose title contains Thai or Japanese characters raises UnicodeEncodeError.", "labels": ["bug"], "state": "open"},
+  {"number": 8, "title": "Add dark mode", "body": "Would love a dark theme for the web UI.", "labels": ["enhancement"], "state": "open"},
+  {"number": 11, "title": "Email notifications not sent when SMTP needs auth", "body": "Our SMTP server needs a username and password but there is no setting for it.", "labels": ["bug"], "state": "open"},
+  {"number": 14, "title": "Old sessions stay valid after password reset", "body": "After resetting my password, a browser that was logged in before is still logged in.", "labels": ["bug", "security"], "state": "open"},
+  {"number": 17, "title": "Install docs miss Python version", "body": "Which Python version is required? The install page doesn't say.", "labels": ["documentation"], "state": "closed"},
+  {"number": 20, "title": "Allow assigning tickets to multiple people", "body": "Feature request: more than one assignee per ticket.", "labels": ["enhancement"], "state": "open"},
+  {"number": 22, "title": "Sort tickets by priority", "body": "The list view should let me sort by priority.", "labels": ["enhancement"], "state": "open"}
+]
