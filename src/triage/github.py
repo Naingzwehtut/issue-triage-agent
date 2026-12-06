@@ -35,9 +35,7 @@ class GitHubClient:
         issues: list[Issue] = []
         page = 1
         while len(issues) < limit:
-            batch = self._get(
-                f"/repos/{self.repo}/issues", state=state, per_page=100, page=page
-            )
+            batch = self._get(f"/repos/{self.repo}/issues", state=state, per_page=100, page=page)
             if not batch:
                 break
             # The issues endpoint also returns pull requests; skip them.

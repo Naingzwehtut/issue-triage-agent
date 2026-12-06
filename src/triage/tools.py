@@ -59,8 +59,15 @@ def submit_triage_schema(allowed_labels: list[str]) -> dict[str, Any]:
         "type": "object",
         "additionalProperties": False,
         "required": [
-            "type", "severity", "severity_reason", "labels", "duplicate",
-            "missing_info", "suspected_files", "summary", "reply",
+            "type",
+            "severity",
+            "severity_reason",
+            "labels",
+            "duplicate",
+            "missing_info",
+            "suspected_files",
+            "summary",
+            "reply",
         ],
         "properties": {
             "type": {"type": "string", "enum": ["bug", "feature", "question", "docs"]},
@@ -176,8 +183,14 @@ class ToolBox:
         self.seen_issue_numbers.update(i.number for i, _ in hits)
         return {
             "results": [
-                {"number": i.number, "title": i.title, "state": i.state, "labels": i.labels,
-                 "score": round(s, 2), "excerpt": i.body[:300]}
+                {
+                    "number": i.number,
+                    "title": i.title,
+                    "state": i.state,
+                    "labels": i.labels,
+                    "score": round(s, 2),
+                    "excerpt": i.body[:300],
+                }
                 for i, s in hits
             ]
         }
